@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "universalmcp": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "practicepanther": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/practicepanther"
+    },
+    "smokeball": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/smokeball"
+    },
+    "filevine": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/filevine"
+    }
+  }
+}
