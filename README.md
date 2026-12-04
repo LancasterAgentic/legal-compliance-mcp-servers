@@ -1,19 +1,19 @@
-# Legal & Compliance MCP Servers for ChatGPT, Claude & Gemini (4,994 Software Tools)
+# Legal & Compliance MCP Servers for ChatGPT, Claude & Gemini (6,673 Software Tools)
 
 [![Universal MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-app.universalmcp%2Fhub-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
 [![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/LICENSE)
 
-Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **4,994 legal practice management, e-signature, contract lifecycle, GRC, and compliance software** over stateless remote Streamable HTTP MCP.
+Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **6,673 legal practice management, e-signature, contract lifecycle, GRC, and compliance software** over stateless remote Streamable HTTP MCP.
 
-Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **120,607** deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
+Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,877** clean deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
 
-- **Website & Full Catalog (120,607 Tools):** [https://universalmcp.app](https://universalmcp.app)
+- **Website & Full Catalog (167,877 Tools):** [https://universalmcp.app](https://universalmcp.app)
 - **Flagship GitHub Hub:** [LancasterAgentic/universalmcp](https://github.com/LancasterAgentic/universalmcp)
 - **Flagship Multi-Software Hub Endpoint:** `https://api.universalmcp.app/mcp`
 - **Dedicated Per-Software Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
-- **Machine-Readable Catalog:** [`catalog.json`](./catalog.json)
+- **Machine-Readable Catalog:** [`catalog.json`](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/catalog.json)
 - **Operator:** **Lancaster Agentic LLC** (`2021 Synergy Ln, Sarasota, FL 34240, USA`; `support@lancasteragentic.com`)
 
 ---
@@ -40,33 +40,40 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **120,60
 
 ---
 
-## Browse All 4,994 Legal & Compliance MCP Servers (21 Shards)
+## Browse All 6,673 Legal & Compliance MCP Servers (28 Shards)
 
-Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under `stacks/` (starting at [`stacks/part-001.md`](./stacks/part-001.md)) so GitHub and search crawlers index 100% of endpoints without truncation:
+Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under `stacks/` (starting at [`stacks/part-001.md`](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-001.md)) so GitHub and search crawlers index 100% of endpoints via crawlable `/blob/main/` links without truncation:
 
 | Shard | Tools | Alphabetical Range | File Size | Endpoint Table |
 |---|---:|---|---:|---|
-| **Part 001** | 246 | `0v99.com` to `AMS Go` | 60.0 KB | [Browse 246 Tools](./stacks/part-001.md) |
-| **Part 002** | 249 | `Anakeen` to `BitCloud` | 60.2 KB | [Browse 249 Tools](./stacks/part-002.md) |
-| **Part 003** | 251 | `bitCorp` to `ChatBotKit` | 60.2 KB | [Browse 251 Tools](./stacks/part-003.md) |
-| **Part 004** | 247 | `ChatComply` to `Contaible` | 60.1 KB | [Browse 247 Tools](./stacks/part-004.md) |
-| **Part 005** | 246 | `Contaxt AI` to `Deepwork AI` | 60.1 KB | [Browse 246 Tools](./stacks/part-005.md) |
-| **Part 006** | 249 | `DEFAI` to `Egomnia` | 60.2 KB | [Browse 249 Tools](./stacks/part-006.md) |
-| **Part 007** | 248 | `EHS-Dashboard` to `FlySafe SMS` | 60.2 KB | [Browse 248 Tools](./stacks/part-007.md) |
-| **Part 008** | 250 | `Flyte` to `HANRIA` | 60.0 KB | [Browse 250 Tools](./stacks/part-008.md) |
-| **Part 009** | 251 | `Harbour` to `IronBit` | 60.0 KB | [Browse 251 Tools](./stacks/part-009.md) |
-| **Part 010** | 252 | `IRRATECH RegTech Platform` to `LawPractica` | 60.1 KB | [Browse 252 Tools](./stacks/part-010.md) |
-| **Part 011** | 249 | `LawPracticeZA` to `Magnar` | 60.1 KB | [Browse 249 Tools](./stacks/part-011.md) |
-| **Part 012** | 249 | `Mahaaya` to `newsrooms.ai` | 60.1 KB | [Browse 249 Tools](./stacks/part-012.md) |
-| **Part 013** | 252 | `Nexa AI - Case Assistant` to `Paddle` | 60.0 KB | [Browse 252 Tools](./stacks/part-013.md) |
-| **Part 014** | 252 | `Paecto` to `Profiscience` | 60.2 KB | [Browse 252 Tools](./stacks/part-014.md) |
-| **Part 015** | 249 | `ProFlyt Nexus` to `RetrieveIQ` | 59.9 KB | [Browse 249 Tools](./stacks/part-015.md) |
-| **Part 016** | 248 | `ReturnPilot GST` to `SignaTrust` | 60.0 KB | [Browse 248 Tools](./stacks/part-016.md) |
-| **Part 017** | 246 | `Signatura` to `SteelCloud` | 60.1 KB | [Browse 246 Tools](./stacks/part-017.md) |
-| **Part 018** | 246 | `SteelSpine AI` to `Tradier` | 60.0 KB | [Browse 246 Tools](./stacks/part-018.md) |
-| **Part 019** | 247 | `TrainHub` to `Vicimus` | 60.1 KB | [Browse 247 Tools](./stacks/part-019.md) |
-| **Part 020** | 250 | `Videntifier` to `Zettaset` | 60.0 KB | [Browse 250 Tools](./stacks/part-020.md) |
-| **Part 021** | 17 | `ZIGRAM` to `Zynetra` | 5.3 KB | [Browse 17 Tools](./stacks/part-021.md) |
+| **Part 001** | 245 | `021` to `aitema` | 59.8 KB | [Browse 245 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-001.md) |
+| **Part 002** | 248 | `Aithericon Platform` to `Atticus` | 60.2 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-002.md) |
+| **Part 003** | 247 | `Attornaid` to `Blumetra` | 60.2 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-003.md) |
+| **Part 004** | 247 | `bluspace` to `CENTURIONarx` | 60.2 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-004.md) |
+| **Part 005** | 249 | `Cerlify` to `CoinGraph` | 60.2 KB | [Browse 249 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-005.md) |
+| **Part 006** | 242 | `Coinranking` to `CourtListener` | 60.2 KB | [Browse 242 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-006.md) |
+| **Part 007** | 245 | `CourtNetra` to `DeskCouncil` | 60.2 KB | [Browse 245 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-007.md) |
+| **Part 008** | 245 | `DeskSys` to `eb1avisa Profile Assessment` | 60.1 KB | [Browse 245 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-008.md) |
+| **Part 009** | 246 | `eBail` to `EZ-CAPSS` | 60.1 KB | [Browse 246 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-009.md) |
+| **Part 010** | 245 | `ezel` to `Fyralynx` | 60.0 KB | [Browse 245 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-010.md) |
+| **Part 011** | 248 | `G1 Technology` to `Hawk Scanner` | 60.2 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-011.md) |
+| **Part 012** | 247 | `Hawk Software` to `Inphini` | 60.1 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-012.md) |
+| **Part 013** | 249 | `InPolicy` to `Kavod` | 60.2 KB | [Browse 249 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-013.md) |
+| **Part 014** | 251 | `Kawach.AI Consent Management` to `LegalAIContracts` | 60.2 KB | [Browse 251 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-014.md) |
+| **Part 015** | 248 | `LegalBanner` to `Maestria One` | 60.2 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-015.md) |
+| **Part 016** | 247 | `Maetra` to `MyMcKenzieCS` | 60.2 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-016.md) |
+| **Part 017** | 250 | `MyNextOffer` to `Ocean Software` | 60.3 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-017.md) |
+| **Part 018** | 250 | `OCEANET` to `PD able` | 60.1 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-018.md) |
+| **Part 019** | 248 | `PDF & 3D Tools` to `ProofDeed` | 60.1 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-019.md) |
+| **Part 020** | 247 | `ProofSnap` to `Regller Platform` | 60.1 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-020.md) |
+| **Part 021** | 247 | `Reglynn EU AI Act Check` to `Scopes` | 60.0 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-021.md) |
+| **Part 022** | 247 | `Scorpio Play` to `Skypher` | 60.2 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-022.md) |
+| **Part 023** | 242 | `SkyPilot` to `StormPro` | 60.2 KB | [Browse 242 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-023.md) |
+| **Part 024** | 244 | `Storypark` to `thryve` | 60.2 KB | [Browse 244 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-024.md) |
+| **Part 025** | 246 | `TI Corporativa e Cibersegurança para empresas` to `URSA Secure` | 60.2 KB | [Browse 246 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-025.md) |
+| **Part 026** | 247 | `USDM Cloud Assurance for SharePoint` to `WasmEdge` | 60.1 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-026.md) |
+| **Part 027** | 250 | `Waste Logics` to `Zwayam` | 60.1 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-027.md) |
+| **Part 028** | 6 | `ZX81 LegalTech` to `æternity` | 3.1 KB | [Browse 6 Tools](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/stacks/part-028.md) |
 
 ---
 
