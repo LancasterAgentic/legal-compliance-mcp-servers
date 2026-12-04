@@ -18,6 +18,26 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,87
 
 ---
 
+<!-- START:BUSINESS_SUBCATEGORIES -->
+## Browse Legal & Compliance by Business Sub-Category (10 Niche Guides)
+
+Jump straight to curated sub-industry MCP guides with real-world buyer prompts, read-only safety guidance, copy-paste configs, and matching software tables — also mirrored as static HTML docs at [lancasteragentic.github.io/legal-compliance/](https://lancasteragentic.github.io/legal-compliance/) and live at [https://universalmcp.app/category/legal-and-compliance](https://universalmcp.app/category/legal-and-compliance):
+
+| Business Sub-Category Guide | Matching Tools | HTML Docs Mirror |
+|---|---:|---|
+| **[Law Firm Practice & Case Management](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/industries/legal-case-management-mcp-servers.md)** | 893 | [Docs Page](https://lancasteragentic.github.io/legal-compliance/legal-case-management/) |
+| **[Contract Lifecycle Management (CLM) & Redlining](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/industries/contract-lifecycle-clm-mcp-servers.md)** | 587 | [Docs Page](https://lancasteragentic.github.io/legal-compliance/contract-lifecycle-clm/) |
+| **[Legal Billing, Trust Accounting & Timekeeping](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/industries/legal-billing-timekeeping-mcp-servers.md)** | 51 | [Docs Page](https://lancasteragentic.github.io/legal-compliance/legal-billing-timekeeping/) |
+| **[eDiscovery, Litigation Hold & Legal Research](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/industries/ediscovery-litigation-mcp-servers.md)** | 322 | [Docs Page](https://lancasteragentic.github.io/legal-compliance/ediscovery-litigation/) |
+| **[GRC, SOC 2, ISO 27001 & Compliance Automation](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/industries/governance-risk-compliance-grc-mcp-servers.md)** | 1,498 | [Docs Page](https://lancasteragentic.github.io/legal-compliance/governance-risk-compliance-grc/) |
+| **[Data Privacy, GDPR/CCPA & Consent Management](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/industries/privacy-gdpr-consent-mcp-servers.md)** | 239 | [Docs Page](https://lancasteragentic.github.io/legal-compliance/privacy-gdpr-consent/) |
+| **[Intellectual Property, Trademarks & Patents](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/industries/ip-trademark-patents-mcp-servers.md)** | 205 | [Docs Page](https://lancasteragentic.github.io/legal-compliance/ip-trademark-patents/) |
+| **[Corporate Governance, Board Portals & Entities](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/industries/corporate-entity-management-mcp-servers.md)** | 187 | [Docs Page](https://lancasteragentic.github.io/legal-compliance/corporate-entity-management/) |
+| **[eSignature, RON Notary & Legal Document Automation](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/industries/notary-esignature-legal-mcp-servers.md)** | 491 | [Docs Page](https://lancasteragentic.github.io/legal-compliance/notary-esignature-legal/) |
+| **[Immigration, Licensing & Regulatory Filing](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/industries/immigration-regulatory-ops-mcp-servers.md)** | 268 | [Docs Page](https://lancasteragentic.github.io/legal-compliance/immigration-regulatory-ops/) |
+
+<!-- END:BUSINESS_SUBCATEGORIES -->
+
 ## Featured Legal & Compliance Software Integrations
 
 | Software | Category | Description | Connect |
