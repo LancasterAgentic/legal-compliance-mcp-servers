@@ -1,5 +1,6 @@
 # Legal & Compliance MCP Servers for ChatGPT, Claude & Gemini (7,699 Software Tools)
 
+[![Connect with Universal MCP](https://universalmcp.app/badge/docusign.svg)](https://universalmcp.app/connect/docusign)
 [![Universal MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-app.universalmcp%2Fhub-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
 [![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
@@ -10,6 +11,7 @@ Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and A
 Powered by **[Universal MCP](https://universalmcp.app)** (part of the **100,000+** Universal MCP catalog — 195,884 deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
 
 - **Website & Full Catalog (100,000+ Software Tools):** [https://universalmcp.app](https://universalmcp.app)
+- **MCP Documentation & Client Setup Guides:** [https://universalmcp.app/docs/mcp](https://universalmcp.app/docs/mcp)
 - **Security & Privacy (Read-Only by Default, Zero Stored Records):** [https://universalmcp.app/security](https://universalmcp.app/security) · [https://universalmcp.app/privacy](https://universalmcp.app/privacy)
 - **Flagship GitHub Hub:** [LancasterAgentic/universalmcp](https://github.com/LancasterAgentic/universalmcp)
 - **Flagship Multi-Software Hub Endpoint:** `https://api.universalmcp.app/mcp`
