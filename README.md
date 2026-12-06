@@ -17,7 +17,7 @@ Powered by **[Universal MCP](https://universalmcp.app)** (part of the **100,000+
 - **Flagship Multi-Software Hub Endpoint:** `https://api.universalmcp.app/mcp`
 - **Dedicated Per-Software Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
 - **Machine-Readable Catalog:** [`catalog.json`](https://github.com/LancasterAgentic/legal-compliance-mcp-servers/blob/main/catalog.json)
-- **Operator:** **Lancaster Agentic LLC** (`2021 Synergy Ln, Sarasota, FL 34240, USA`; `support@lancasteragentic.com`)
+- **Operator:** **Lancaster Agentic LLC** (`Sarasota, FL, USA`; `support@lancasteragentic.com`)
 
 ---
 

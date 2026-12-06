@@ -180,4 +180,4 @@ Powered by **[Universal MCP](https://universalmcp.app)** (**167,877** clean dedu
 - **Live Web Directory Category:** [Legal & Compliance on universalmcp.app](https://universalmcp.app/category/legal-and-compliance)
 - **Static HTML Docs Mirror:** [lancasteragentic.github.io/legal-compliance/ediscovery-litigation/](https://lancasteragentic.github.io/legal-compliance/ediscovery-litigation/)
 - **Flagship Hub:** [LancasterAgentic/universalmcp](https://github.com/LancasterAgentic/universalmcp)
-- **Operator:** **Lancaster Agentic LLC** (`2021 Synergy Ln, Sarasota, FL 34240, USA`; `support@lancasteragentic.com`)
+- **Operator:** **Lancaster Agentic LLC** (`Sarasota, FL, USA`; `support@lancasteragentic.com`)
