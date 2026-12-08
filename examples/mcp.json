@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "universalmcp": {
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "practicepanther": {
+      "url": "https://api.universalmcp.app/mcp/practicepanther"
+    },
+    "smokeball": {
+      "url": "https://api.universalmcp.app/mcp/smokeball"
+    },
+    "filevine": {
+      "url": "https://api.universalmcp.app/mcp/filevine"
+    }
+  }
+}
